@@ -2,7 +2,7 @@
 
 **Versão**: 2.1.0  
 **Base URL**: `http://seu-servidor:3000`  
-**Autor**: Jackson Tomelin — UniController
+**Autor**: Jackson Tomelin — Unificado Sistemas
 
 ---
 
@@ -687,9 +687,9 @@ PerimeterX-Solver/
 
 ## Licença
 
-Projeto proprietário — UniController / Jackson Tomelin
+Projeto proprietário — Unificado Sistemas / Jackson Tomelin
 
 ---
 
 *Documentação gerada em 2026-08-23*
-*PX Solver v2.1.0 — UniController*
+*PX Solver v2.1.0 — Unificado Sistemas*
